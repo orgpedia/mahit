@@ -1,0 +1,29 @@
+# Written by `mahdept values` from department.yml (make does it before every docflow command): never edit it here.
+# flow.yml puts these in for ${name} when it loads (orgpedia/doc specs/docflow.md §P4a).
+data:
+  profiles: mh_gr-1
+  registry: empty
+  memory: empty
+profiles: mh_gr-1
+masthead_names: इलेक्ट्रॉनिक्स\s*,\s*माहिती\s*तंत्रज्ञान\s*व\s*कृत्रिम\s*बुद्धिमत्ता\s*विभाग
+masthead_words: इलेक्ट्रॉनिक्स
+max_pages: 20
+ocr: none
+department:
+  code: mahit
+  kind: department
+  names:
+    en: Information Technology
+  masthead:
+    names:
+    - इलेक्ट्रॉनिक्स, माहिती तंत्रज्ञान व कृत्रिम बुद्धिमत्ता विभाग
+  max_pages: 20
+  cloud_vision_budget: 0.75
+  ocr: none
+  set_aside:
+    rules: []
+  shared_lists: LFS/mahGRs/flow/mahit/common
+  data:
+    profiles: mh_gr-1
+    registry: empty
+    memory: empty
