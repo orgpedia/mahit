@@ -6,19 +6,19 @@
     "sha256": "3473cc5dddf6d4e9faa6a229af8b8b1c0c857c1ccb93f703d3e61117aeb14511"
   },
   "state": {
-    "last_revision": 31,
+    "last_revision": 33,
     "edits_file": "201804051601333111.pdf.edits.yml",
     "edits_hash": "",
     "steps": {},
     "steps_seen": {
       "import": "3473cc5dddf6d4e9faa6a229af8b8b1c0c857c1ccb93f703d3e61117aeb14511 3473cc5dddf6d4e9faa6a229af8b8b1c0c857c1ccb93f703d3e61117aeb14511 1",
-      "text": "78081c88c16dde13 13e0768f2bb5d829 1",
+      "text": "ae6b30bd7df29c49 92e9f033c214e3c0 1",
       "text_kind": "d6e87619cd642a98 09f51c73ff01acf9 1",
       "page_ocr": "- - 0",
       "ocr_doubt": "a1a307570a5459f2 adf14507979e2f4b 1",
       "budget_ocr": "f9a22b9b2e0c4db5 eaf6220936140097 1",
       "gcv_page": "- - 0",
-      "words": "9cb82c0fc14ece5e 8e8f0ba3b230e524 1",
+      "words": "1c5925bf8acd0c13 8e8f0ba3b230e524 1",
       "text_check": "ce0e2ba7c1adfbc9 bbc72afba6e7b430 1",
       "shapes": "d515ce4a06188fe0 1713e9c27a6dde62 1",
       "lines": "e5276544b2288ff7 36c008d73401e6c9 1",
@@ -31,9 +31,9 @@
       "role_check": "3cd1e21b37c95c09 31859e0c449fbc34 1",
       "block_check": "c647cf01ab3cbf1d 0cab7701f2e97761 1",
       "values": "4f3520cef55d94ae 3fd10bdc18715940 1",
-      "issues_report": "c22124b41ddd8775 - 1",
-      "repeats_report": "664871f9bad19475 - 1",
-      "tables_report": "5c36c1eacf60eb0f - 1"
+      "issues_report": "9eebab5bf45c354c - 1",
+      "repeats_report": "9a399df3ce6133f4 - 1",
+      "tables_report": "ee69186fbbc67618 - 1"
     }
   },
   "status": "done",
@@ -61,7 +61,7 @@
     "text": {
       "task": "pdf_words",
       "version": "1",
-      "config_hash": "931579119111be51"
+      "config_hash": "497851928305ad7c"
     },
     "text_check": {
       "task": "deva_check",
@@ -146,12 +146,12 @@
   },
   "output": {
     "path": "../../export/build_doc_/201804051601333111.pdf.govdoc.json.zst",
-    "sha256": "c1522a87f82544fbc11b5c2e712d6b58c9f6b236cdc63c42e7d87fb8375e0fb2",
-    "size": 18642,
-    "revision": 31
+    "sha256": "95ab8d7ab3a3e0132d2ea9f48aae8ce887154fe180f2e7010fc5528d6c0d4898",
+    "size": 18733,
+    "revision": 33
   },
   "pages": 2,
   "image_pages": 0,
   "fingerprint_applies": "4f093582ffd9ba6a",
-  "fingerprint": "5b821558a61386c2"
+  "fingerprint": "ac9823a231e74ffe"
 }
