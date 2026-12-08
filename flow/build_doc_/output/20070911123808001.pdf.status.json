@@ -3,38 +3,14 @@
   "file_id": "f_168b2f88f84d1fd4",
   "source": {
     "path": "input/pdfs/2003-08/20070911123808001.pdf",
-    "sha256": "168b2f88f84d1fd4da8bb50c7b58ae7e16a6f688c59f64a175b296fd0c197396"
+    "sha256": "168b2f88f84d1fd4da8bb50c7b58ae7e16a6f688c59f64a175b296fd0c197396",
+    "record_hash": "5c1eba66641e8270"
   },
   "state": {
-    "last_revision": 20,
+    "last_revision": 21,
     "edits_file": "20070911123808001.pdf.edits.yml",
     "edits_hash": "",
-    "steps": {},
-    "steps_seen": {
-      "import": "168b2f88f84d1fd4da8bb50c7b58ae7e16a6f688c59f64a175b296fd0c197396 168b2f88f84d1fd4da8bb50c7b58ae7e16a6f688c59f64a175b296fd0c197396 1",
-      "text": "3210d590d2483390 8141316f45d53ad6 1",
-      "text_kind": "b55b29eb6f284522 a00316dcb44ea342 1",
-      "page_ocr": "81e58f46304a09aa 968ed5b0ba3bbc41 1",
-      "ocr_doubt": "9e432d565c54934f adb8403ed2069d20 1",
-      "budget_ocr": "51891e20045c3efd 17dd75bb2f52814d 1",
-      "gcv_page": "cef22305560ea022 3f58f5b81126e2e5 1",
-      "words": "eb59de6cf62411f3 26f7639560b09d1f 1",
-      "text_check": "0881d12f6035c55b bd11fbbe24c67687 1",
-      "shapes": "cb1a66f6669d13c2 805a9352048bff58 1",
-      "lines": "119d6123722ea16f 46733dfc33ee4ec1 1",
-      "layout": "a0522ae90df1cff5 ba6ce0d08ebddb4c 1",
-      "tables": "ca0865bd51f1fd04 487ac9bd20bf4868 1",
-      "table_check": "c8cc3db6469ad56b 8e4ea4cd4d4d1daf 1",
-      "split": "ab9fa2ead6d675dc 3e4d81e89d5859ab 1",
-      "roles": "9bd7a0300f41ca70 a8264f2c72e77200 1",
-      "lists": "f9b1e8e7ea1dc0e3 5ff93f7f39dde099 1",
-      "role_check": "8d0823417d0c0112 969472004333be44 1",
-      "block_check": "3b194e24eab2770c 14d33ce3106a2a03 1",
-      "values": "446f52def1b35eee a63f6666d8616f36 1",
-      "issues_report": "f227934fb51c2425 - 1",
-      "repeats_report": "1dd71dc80bdc3ed0 - 1",
-      "tables_report": "1e117422444f3188 - 1"
-    }
+    "steps": {}
   },
   "status": "done",
   "issues": {
@@ -167,6 +143,5 @@
     "size": 54929,
     "revision": 20
   },
-  "fingerprint_applies": "4f093582ffd9ba6a",
-  "fingerprint": "ac9823a231e74ffe"
+  "fingerprint_applies": "4f093582ffd9ba6a"
 }
