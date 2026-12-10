@@ -1,0 +1,43 @@
+{
+  "name": "20070505122208001.pdf",
+  "file_id": "f_e73eca434fa3269f",
+  "state": {
+    "edits_file": "20070505122208001.pdf.edits.yml",
+    "edits_hash": "",
+    "last_revision": 2,
+    "steps": {},
+    "steps_seen": {
+      "import": "a03d9453a819b4fb a03d9453a819b4fb 1",
+      "glossary": "fb1d33ab3a945282 30bc8cdcb29d3d4e 1",
+      "translate_en": "- - 0",
+      "issues_report": "9c0295f855c5f756 - 1"
+    }
+  },
+  "status": "done",
+  "issues": {
+    "total": 0,
+    "by_code": {}
+  },
+  "versions": {
+    "glossary": {
+      "task": "glossary_tagger",
+      "version": "2",
+      "config_hash": "0117b7405a1d20dd"
+    }
+  },
+  "pages": 1,
+  "image_pages": 0,
+  "output": {
+    "path": "../../export/translate_/20070505122208001.pdf.en.json.zst",
+    "sha256": "39b052320d8d692f9e46ca22d57b9aa9eef1f49a5c8986d0f820e054b9dcbc64",
+    "sha1": "BQ2OD5OQPMB5SFWVLSENJ6L6DJUQ66UG",
+    "size": 440,
+    "revision": 2
+  },
+  "base": {
+    "sha256": "08ab99eb8efd0fca10c6c06c3d55820b7f34a7330feb12f23c7b5e5273c52802",
+    "key": "a03d9453a819b4fb"
+  },
+  "fingerprint_applies": "ee3e7dc385b577dc",
+  "fingerprint": "3666ec2dcf88777b"
+}
