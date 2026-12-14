@@ -8,17 +8,17 @@
     "sha1": "7X2GHIZIPMFQOL474J52ACGXRTJC2OIL"
   },
   "state": {
-    "last_revision": 22,
+    "last_revision": 24,
     "edits_file": "20090709152059001.pdf.edits.yml",
     "edits_hash": "",
     "steps": {},
     "steps_seen": {
       "import": "5ec66df234fcf34c2657df1f7f7161573ee9de08c24c0af2af53f3b58a9df236 5ec66df234fcf34c2657df1f7f7161573ee9de08c24c0af2af53f3b58a9df236 1",
       "text": "dd5e547d945e65a0 94af9a83e9c70d6e 1",
-      "text_kind": "0be27f9b559cbea9 f0e28bdc9736d913 1",
+      "text_kind": "6342ac7f34559a50 f0e28bdc9736d913 1",
       "page_ocr": "9394cfc20b0f8a20 10436926c38899ae 1",
       "ocr_doubt": "6e3f7a97d5b42dfe 39685440fde86cd1 1",
-      "budget_ocr": "312700aa822b0be9 4133c26fe5f56c7e 1",
+      "budget_ocr": "aa28266dfa9457d4 4133c26fe5f56c7e 1",
       "gcv_page": "- - 0",
       "words": "5aa611f7f9ce6fa6 5e34645cefe3bed9 1",
       "text_check": "a4da816366ed9217 dc62ffa1bee488ec 1",
@@ -155,11 +155,11 @@
   "image_pages": 1,
   "output": {
     "path": "../../export/build_doc_/20090709152059001.pdf.govdoc.json.zst",
-    "sha256": "9ee91c9411e7c512ecb8bb9e453416683a88242a5cf41168701c8bb725faec1e",
-    "sha1": "K7NMR2A7G5XUCAG3V43JOK6F2IAV3YAQ",
-    "size": 13285,
-    "revision": 22
+    "sha256": "6e0b112066388fc43d59dbf10ab170e8843b73aabca1942425a25ed9a5a0630e",
+    "sha1": "XHLXSBUBQDIIWT5XS7QRB3LWTLLQXI5S",
+    "size": 13345,
+    "revision": 24
   },
   "fingerprint_applies": "4f093582ffd9ba6a",
-  "fingerprint": "0b1ba86f6505e950"
+  "fingerprint": "635ea4d9217be82e"
 }
